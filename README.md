@@ -31,6 +31,7 @@ En Arequipa el índice UV llega a la categoría «extremo» casi a diario en ver
     ├── Grupo06_Alerta_UV_Articulo_y_Presentacion.pdf   entrega final
     ├── Articulo_IEEE_Alerta_UV_Grupo06.pdf
     └── figuras/                     diagramas UML y autómatas
+        └── capturas/                capturas de VDMJ y UPPAAL (anexos C y D)
 ```
 
 ## Requisitos
