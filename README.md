@@ -84,5 +84,5 @@ También se puede abrir `uppaal/alerta_uv.xml` en UPPAAL e ir a la pestaña **Ve
 
 - Entrega final (artículo + diapositivas): [docs/Grupo06_Alerta_UV_Articulo_y_Presentacion.pdf](docs/Grupo06_Alerta_UV_Articulo_y_Presentacion.pdf)
 - Artículo: [docs/Articulo_IEEE_Alerta_UV_Grupo06.pdf](docs/Articulo_IEEE_Alerta_UV_Grupo06.pdf)
-- Video de presentación: [carpeta de Google Drive](https://drive.google.com/drive/folders/1vr3s796qSmJb97FL0z5ge5k5AGx-0rbo?usp=sharing)
+- Video de presentación: [Google Drive](https://drive.google.com/file/d/1GMGmjHfLx2CCI1_JPOgWeTTAseRt5_pK/view?usp=sharing)
 - Repositorio: https://github.com/Victor-Gonzalo-Maldonado-Vilca/alerta-uv-vdmpp-uppaal
